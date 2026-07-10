@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "265530635258",
+    "project_id": "safeher-d34e4",
+    "storage_bucket": "safeher-d34e4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:265530635258:android:071b547d9fe73366562a43",
+        "android_client_info": {
+          "package_name": "com.deepseed.safeher"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmu4evXzi5X6kmyXKi9ZnZso7g8gf_hHo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

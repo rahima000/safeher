@@ -1,0 +1,26 @@
+package com.deepseed.safeher
+
+sealed class Screen(val route: String) {
+    object Splash : Screen("splash")
+    object Onboarding : Screen("onboarding")
+    object Login : Screen("login")
+    object Register : Screen("register")
+    object Home : Screen("home")
+    object Main : Screen("main")
+    object Admin : Screen("admin")
+    object Sos : Screen("sos")
+    object TrustedContacts : Screen("trusted_contacts")
+    object FindHelp : Screen("find_help")
+    object Report : Screen("report")
+    object Chat : Screen("chat")
+    object Education : Screen("education")
+    object MythsFacts : Screen("myths_facts")
+    object KnowYourRights : Screen("know_your_rights")
+    object SurvivorStories : Screen("survivor_stories")
+    object HealthyRelationships : Screen("healthy_relationships")
+    object Journal : Screen("journal")
+    object JournalPin : Screen("journal_pin")
+    object EvidenceVault : Screen("evidence_vault")
+    object Disguise : Screen("disguise")
+    object Profile : Screen("profile")
+}
